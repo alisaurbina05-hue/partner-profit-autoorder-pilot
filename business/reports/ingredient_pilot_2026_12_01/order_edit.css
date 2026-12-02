@@ -1,0 +1,13 @@
+.order-editor,.stock-editor{margin-top:14px;border-top:1px solid #dfe6d9;padding-top:12px;color:#183d30}
+.order-editor summary,.stock-editor summary{cursor:pointer;font-weight:700;color:#285d43}
+.edit-lines{display:grid;gap:8px;margin:12px 0}
+.edit-line{display:grid;grid-template-columns:minmax(180px,1fr) 110px 130px auto auto;gap:8px;align-items:end;border-bottom:1px solid #edf0e9;padding-bottom:8px}
+.edit-line label,.edit-add label,.edit-pricing label,.stock-editor label{display:grid;gap:4px;font-size:12px;color:#5d7164}
+.order-editor input,.order-editor select,.stock-editor input{box-sizing:border-box;width:100%;padding:8px;border:1px solid #cbd9cc;border-radius:8px;background:#fff;color:#183d30;font:inherit}
+.order-editor button,.stock-editor button{padding:9px 12px;border:0;border-radius:8px;background:#315f43;color:#fff;cursor:pointer;font:inherit}
+.edit-add,.edit-pricing{display:flex;flex-wrap:wrap;gap:9px;align-items:end;margin:12px 0}
+.edit-add select:first-child{flex:1 1 270px;min-width:0}.edit-add select[data-field=ingredient]{flex:1 1 180px}
+.edit-add label,.edit-pricing label{min-width:110px}.edit-pricing{border-top:1px solid #dfe6d9;padding-top:12px}.edit-pricing small{flex-basis:100%}
+.stock-editor{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.stock-editor summary{flex-basis:100%}.stock-editor label{min-width:135px}
+.edit-stock{display:flex;flex-wrap:wrap;gap:9px;align-items:end;border-top:1px solid #dfe6d9;padding-top:12px}.edit-stock b{flex-basis:100%}.edit-stock select{flex:1 1 200px}.edit-stock label{display:grid;gap:4px;min-width:110px;font-size:12px;color:#5d7164}
+@media(max-width:850px){.edit-line{grid-template-columns:1fr 1fr}.edit-line>span{grid-column:1/-1}}

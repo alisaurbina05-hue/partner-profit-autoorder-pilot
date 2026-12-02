@@ -1,0 +1,12 @@
+# Runtime data and private access stay outside GitHub.
+*.sqlite3
+*.sqlite3-*
+ingredient_snapshot_*.json
+ingredient_ledger_*.json
+sales_ledger.json
+fresh_sales.json
+machine_registry.json
+data.js
+*.log
+__pycache__/
+*.pyc

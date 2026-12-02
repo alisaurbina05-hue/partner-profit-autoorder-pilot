@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ингредиенты · пилот управляющей франшизы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="order_flow.css">
+  <link rel="stylesheet" href="inventory_view.css">
+  <link rel="stylesheet" href="order_edit.css">
+  <link rel="stylesheet" href="snack_view.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">t<span>&</span>w</span><span class="brand-copy">TAKE&WAKE<small>ОПЕРАЦИОННЫЙ ЦЕНТР</small></span></a>
+      <div class="side-label">ПИЛОТНЫЙ МОДУЛЬ</div>
+      <nav class="side-nav" aria-label="Разделы">
+        <a class="active" href="#overview" data-view="dashboard"><span>▦</span> Обзор</a>
+        <a href="#order" data-view="dashboard"><span>▤</span> Лист заказа</a>
+        <a href="#inventory" data-view="inventory"><span>◫</span> Учёт ингредиентов</a>
+        <a href="#snacks" data-view="dashboard"><span>▤</span> Снеки</a>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="side-note"><div class="live-dot"></div><span>Локальный прототип<br><small>Заказы сохраняются в браузере</small></span></div>
+      <div class="side-bottom">Управляющая франшиза <span>KiT · 384502</span></div>
+    </aside>
+    <main>
+      <header class="topbar"><div class="crumb">Операционный центр <span>/</span> Прогноз закупки</div><div class="top-right"><span class="status-pill">● ПИЛОТ</span><span id="snapshot-status">Загрузка среза KiT…</span></div></header>
+      <div class="content">
+        <div id="dashboard-view">
+        <section class="hero" id="overview">
+          <div class="hero-copy"><div class="eyebrow"><span class="line"></span> УМНАЯ ЗАКУПКА / ВЕРСИЯ 0.1</div><h1>Ингредиенты<br><em>под контролем.</em></h1><p>Продажи каждого аппарата превращаются в прогноз расхода, список пополнения и ориентир по стоимости закупки.</p><div class="hero-actions"><a class="primary-btn" href="#order">Смотреть заказ <span>↗</span></a></div></div>
+          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="bean bean-a"></div><div class="bean bean-b"></div><div class="cup"><div class="cup-lid"></div><div class="cup-body"><b>T<span>&</span>W</b><small>COFFEE CO.</small></div></div><div class="floating-label label-a">от продаж</div><div class="floating-label label-b">к заказу ↗</div></div>
+        </section>
+        <section class="controls"><div class="control-copy"><span class="section-kicker">01 / КОНФИГУРАЦИЯ</span><h2>Параметры прогноза</h2></div><div class="control-row"><label class="select-wrap">Аппарат<select id="machine"></select></label><div class="segmented" role="group" aria-label="Горизонт прогноза"><button data-days="7" class="selected">7 дней</button><button data-days="14">14 дней</button><button data-days="30">30 дней</button></div></section>
+        <div class="period-strip"><div><small>ПРОДАЖИ ПАРТНЁРА · KiT</small><b id="sales-period">—</b></div><div><small>ЗАКАЗА ХВАТИТ ОРИЕНТИРОВОЧНО</small><b id="cover-period">—</b></div><div><small>УЧТЕНО В РЕЦЕПТУРАХ</small><b id="matched-sales">—</b></div></div>
+        <section class="metric-grid" aria-label="Ключевые показатели"><article class="metric"><span class="metric-label">В ПРОГНОЗЕ</span><strong id="metric-machines">—</strong><small>кофейных аппаратов с продажами за 14 дней</small><span class="metric-icon">⌁</span></article><article class="metric"><span class="metric-label">ПРОДАЖИ</span><strong id="metric-sales">—</strong><small>напитков за выбранный период</small><span class="metric-icon">◉</span></article><article class="metric accent"><span class="metric-label">ОРИЕНТИР ЗАКУПКИ</span><strong id="metric-cost">—</strong><small id="cost-caption">по товарам с ценой в каталоге</small><span class="metric-icon">↗</span></article></section>
+        <section class="snack-section" id="snacks"><div class="section-head"><div><span class="section-kicker">СНЕКИ / ОТДЕЛЬНЫЙ УЧЁТ</span><h2>Снековые автоматы</h2><p>Продажи за тот же период KiT. Снеки не включены в расчёт кофейных ингредиентов и заказ.</p></div><strong id="snack-summary">—</strong></div><div id="snack-machines" class="snack-grid"></div></section>
+        <section class="order-section" id="order"><div class="section-head"><div><span class="section-kicker">02 / ПЛАН ЗАКУПКИ</span><h2 id="order-title">Примерный заказ</h2><p>Количество округлено до упаковок. Кнопка создаёт внутренний заказ по станциям; поставщику он не отправляется.</p></div><div class="order-actions"><button id="download" class="outline-btn">↓ Скачать CSV</button><button id="place-order" class="primary-btn">Заказать <span>→</span></button></div></div><div class="order-layout"><div class="order-main"><div class="table-head"><span>ИНГРЕДИЕНТ / ТОВАР</span><span>ПОТРЕБНОСТЬ</span><span>ЗАКАЗ</span><span>СУММА</span></div><div id="rows" class="order-rows"></div><div class="table-foot"><div><b>Итого с известными ценами</b><small>Неучтённые цены указаны отдельно</small></div><strong id="total">—</strong></div></div><aside class="summary"><div class="summary-top"><span>ПОТРЕБНОСТЬ В СТАКАНАХ</span><strong id="summary-cups">—</strong><small>за выбранный горизонт</small></div><div class="summary-divider"></div><div class="summary-line"><span>Сейчас на станциях</span><b id="current-cups">—</b></div><div class="summary-line"><span>Макс. загрузка стаканов</span><b>1 000 шт. / ТА</b></div><div class="summary-line"><span>Первая загрузка</span><b id="first-load">—</b></div><div class="summary-line"><span>Резерв для дозагрузки</span><b id="reserve">—</b></div><div class="summary-bottom"><span>↗</span> Полученный заказ распределяется между станцией и резервом с учётом вместимости.</div></aside></div></section>
+        <section class="flow-section" id="orders"><div class="section-head"><div><span class="section-kicker">03 / СТАНЦИИ</span><h2>Заказы по станциям</h2><p id="flow-note">После получения заказа остатки и расчётный расход доступны в разделе «Учёт ингредиентов» слева.</p></div></div><div id="flow-message" class="flow-message" role="status"></div><div id="order-cards" class="order-cards"></div><div id="inventory-table" hidden></div></section>
+        </div>
+        <section class="inventory-view" id="inventory" aria-label="Учёт ингредиентов"><div class="inventory-title"><div><span class="section-kicker">УЧЁТ / СТАНЦИИ</span><h1>Ингредиенты на станциях</h1><p>Остатки после получения заказа и расчётный расход по продажам KiT. Выберите станцию, чтобы увидеть каждый ингредиент.</p></div><div class="inventory-legend"><span><i class="dot danger"></i> до 3 дней</span><span><i class="dot warning"></i> более 3, менее 7 дней</span><span><i class="dot healthy"></i> от 7 дней</span></div></div><div class="inventory-layout"><aside class="station-list-panel"><div class="station-list-heading"><b>Станции</b><span id="station-count">—</span></div><input id="station-search" type="search" placeholder="Название или номер ТА" aria-label="Поиск станции"><div id="station-list" class="station-list"></div></aside><div id="station-detail" class="station-detail"></div></div></section>
+        <footer><span>TAKE&WAKE × CUPSLOCKER</span><span>Пилот прогноза закупки · 2026</span></footer>
+      </div>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="order_model.js"></script>
+  <script src="app.js"></script>
+  <script src="order_edit.js"></script>
+  <script src="order_ui.js"></script>
+  <script src="inventory_view.js"></script>
+</body>
+</html>

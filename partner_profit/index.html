@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Прибыль партнёра · TAKE&WAKE</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<aside><div class="brand">TAKE&WAKE</div><small>Партнёрская аналитика</small><nav><button data-tab="overview" class="active">Обзор прибыли</button><button data-tab="machines">Автоматы</button><button data-tab="products">Товары</button><button data-tab="expenses">Расходы</button><button data-tab="catalog">Закупочные цены</button><button data-tab="ingredients">Автозаказ и учёт</button></nav><small class="aside-bottom">Локальный пилот · данные расходов сохраняются на этом компьютере</small></aside>
+<main><header><div><div class="eyebrow">KiT Vending · финансовый результат</div><h1>Прибыль партнёра</h1><p>Алексей Недоварков · компания KiT 387794</p></div><div class="controls"><input id="month" type="month"><button id="refresh">Обновить KiT</button></div></header><div id="message"></div><section id="overview" class="active"></section><section id="machines"></section><section id="products"></section><section id="expenses"></section><section id="catalog"></section><section id="ingredients"><div class="ingredient-intro"><h2>Автозаказ и учёт ингредиентов</h2><p>Заказы, остатки и прогноз по автоматам этого партнёра. Продажи KiT за последние 14 дней; финансовый расчёт выше использует выбранный месяц.</p></div><iframe id="ingredient-frame" title="Автозаказ и учёт ингредиентов партнёра" loading="lazy"></iframe></section><footer>Расчёт на основе продаж KiT и сохранённых расходов. Закупки ингредиентов не вычитаются повторно, если их расход уже учтён в себестоимости.</footer></main>
+<script src="/app.js"></script></body>
+</html>

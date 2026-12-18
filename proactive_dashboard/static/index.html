@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проактивная помощь — дашборд</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/extra.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">TAKE<span>&amp;</span>WAKE<small>ПРОАКТИВНАЯ ПОМОЩЬ</small></div>
+      <nav aria-label="Разделы дашборда">
+        <button class="nav active" data-view="overview" type="button">◉ &nbsp; Обзор сети</button>
+        <a class="nav" href="/pilot.html">◉ &nbsp; Пилот: 17 партнёров</a>
+        <button class="nav" data-view="partners" type="button">▤ &nbsp; Управляющая франшиза</button>
+        <button class="nav" data-view="events" type="button">⚠ &nbsp; События</button>
+        <button class="nav" data-view="stations" type="button">▦ &nbsp; Станции</button>
+        <button class="nav" data-view="history" type="button">◷ &nbsp; История</button>
+        <button class="nav" data-view="settings" type="button">⚙ &nbsp; Настройки правил</button>
+      </nav>
+      <div class="side-note">Локальный дашборд<br>Данные KiT · только чтение</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow">МОНИТОРИНГ ПАРТНЁРОВ</div><h1 id="page-title">Обзор сети</h1><p id="page-subtitle">Подключения и текущее состояние станций</p></div>
+        <div class="header-actions"><span class="live" id="connection">Загрузка данных</span><button id="refresh" class="primary" type="button">↻ Обновить</button></div>
+      </header>
+      <div id="error" class="error" role="alert" hidden></div>
+      <div id="freshness" class="freshness" aria-live="polite">Проверяем источник данных…</div>
+      <section class="panel pilot-teaser"><div><div class="eyebrow">ПРОАКТИВНАЯ ПОМОЩЬ</div><h2>17 партнёров · отправка уведомлений включена</h2><p>Отдельная сводка показывает предполагаемые и фактически отправленные уведомления партнёрам.</p></div><a class="secondary" href="/pilot.html">Открыть пилот →</a></section>
+      <section class="company-card view" data-panel="partners" aria-label="Подключённая компания" hidden>
+        <div class="company-icon">УФ</div>
+        <div class="company-copy"><div class="tiny-label">ПОДКЛЮЧЕННАЯ КОМПАНИЯ</div><h2>Управляющая франшиза</h2><div class="company-meta">KiT ID 384502 <span>·</span> Мониторинг включён <span>·</span> <span id="state-coverage">Ожидание KiT</span></div></div>
+        <div class="company-time">Данные KiT<br><strong id="updated">Ожидание</strong><small id="monitor-updated"></small></div>
+      </section>
+      <section class="metrics view" data-panel="overview" aria-label="Показатели сети">
+        <div class="metric good"><span>Компаний в прежнем обзоре</span><strong id="count-partners">1</strong><small>пилот 17 партнёров — по ссылке выше</small></div>
+        <div class="metric"><span>Всего аппаратов</span><strong id="count-total">—</strong><small id="total-caption">в компании</small></div>
+        <div class="metric good"><span>На связи</span><strong id="count-online">—</strong><small>без ошибок</small></div>
+        <div class="metric warning"><span>Требуют внимания</span><strong id="count-attention">—</strong><small><span id="count-offline">—</span> без связи</small></div>
+        <div class="metric muted"><span>Нет данных KiT</span><strong id="count-unknown">—</strong><small>статус не определён</small></div>
+      </section>
+      <section class="overview-panel panel view" data-panel="overview">
+        <div class="panel-header"><div><div class="eyebrow">ПОДКЛЮЧЕНИЯ</div><h2>Партнёры в мониторинге</h2></div><button class="secondary open-view" data-target="partners" type="button">Открыть партнёров →</button></div>
+        <div id="overview-partners"><div class="overview-row"><div><strong>Управляющая франшиза</strong><small>KiT ID 384502 · подключена</small></div><span id="overview-summary">Получаем состояние…</span><button class="secondary open-view" data-target="stations" type="button">Станции →</button></div></div>
+        <div class="overview-foot"><span id="overview-events">Текущие события загружаются</span><button class="link-button open-view" data-target="events" type="button">Смотреть события →</button></div>
+      </section>
+      <section class="panel view" data-panel="partners" hidden>
+        <div class="panel-header"><div><div class="eyebrow" id="partner-count-label">1 ПАРТНЁР</div><h2>Подключённые компании</h2></div><label class="period-control">Период <select id="period-filter"><option value="7">7 дней</option><option value="30" selected>30 дней</option><option value="all">Доступный журнал</option></select></label></div>
+        <div id="partners-list" class="partner-list"></div>
+        <p class="panel-copy">Уведомления и восстановления считаются по последним 10 000 записям журнала монитора. История до включения журнала не восстановлена.</p>
+      </section>
+      <section class="workspace view" data-panel="stations" hidden>
+        <div class="list-panel">
+          <div class="panel-header"><div><div class="eyebrow">АППАРАТЫ</div><h2>Все станции компании</h2></div><button id="export" class="secondary" type="button" disabled>↓ Скачать CSV</button></div>
+          <div class="controls"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Найти станцию или номер" autocomplete="off"></label><div class="filters" role="group" aria-label="Фильтр по состоянию"><button class="filter selected" data-filter="all" type="button">Все</button><button class="filter" data-filter="attention" type="button">Проблемы</button><button class="filter" data-filter="online" type="button">На связи</button><button class="filter" data-filter="unknown" type="button">Нет данных</button></div></div>
+          <div class="table-wrap"><table><thead><tr><th>СТАНЦИЯ</th><th>СОСТОЯНИЕ</th><th>ПОСЛЕДНИЙ ОТКЛИК</th><th>УВЕДОМЛЕНИЕ</th></tr></thead><tbody id="stations"><tr><td colspan="4" class="empty">Получаем данные KiT…</td></tr></tbody></table></div>
+          <div class="table-foot"><span id="shown">Ожидание данных</span><span>Обновление вручную или каждые 5 минут</span></div>
+        </div>
+        <aside class="detail-panel" aria-label="Детали станции">
+          <div class="eyebrow">ДЕТАЛИ СТАНЦИИ</div>
+          <div id="details" class="detail-empty">Выберите станцию в таблице, чтобы увидеть её состояние.</div>
+        </aside>
+      </section>
+      <section class="panel view" data-panel="events" hidden><div class="eyebrow">ТЕКУЩИЕ СОБЫТИЯ</div><h2>Станции с активными проблемами</h2><div class="event-toolbar"><label><input id="events-needs-check" type="checkbox"> Нужна проверка уведомления</label><span id="events-count"></span></div><div id="events-list" class="events-list">Получаем данные…</div></section>
+      <section class="panel view" data-panel="history" hidden>
+        <div class="panel-header"><div><div class="eyebrow">ИСТОРИЯ</div><h2>Журнал инцидентов</h2></div><button id="export-history" class="secondary" type="button" disabled>↓ Скачать CSV</button></div>
+        <p class="panel-copy">Обнаружение, уведомление и восстановление собраны в один инцидент. Если начало не записано, оно остаётся неизвестным.</p>
+        <div class="history-controls"><label class="search"><span>⌕</span><input id="history-search" type="search" placeholder="Номер или название станции" autocomplete="off"></label><label>Статус <select id="history-filter"><option value="all">Все</option><option value="open">Не завершены</option><option value="resolved">Восстановлены</option><option value="notified">С уведомлением</option></select></label></div>
+        <div id="history-list" class="history-list" aria-live="polite">Загружаем журнал…</div>
+        <div id="history-shown" class="table-foot"></div>
+      </section>
+      <section class="panel view" data-panel="settings" hidden><div class="eyebrow">НАСТРОЙКИ ПРАВИЛ</div><h2>Действующие правила мониторинга</h2><div class="rules"><div><strong>Нет связи</strong><span>Ранний сигнал после 10 минут; подтверждение KiT после часа.</span></div><div><strong>Питание</strong><span>Свежий статус KiT об отключении питания.</span></div><div><strong>Оплата и шина</strong><span>Коды 2 и 29 при свежем отклике станции.</span></div><div><strong>Уведомления</strong><span>В диалог сопровождения, один раз на новый эпизод.</span></div></div><p class="panel-copy">Параметры показаны для проверки. Изменение правил из дашборда пока не включено.</p></section>
+    </main>
+  </div>
+</body>
+</html>

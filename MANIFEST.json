@@ -1,0 +1,310 @@
+{
+  "created_at_utc": "2026-12-18T11:19:21.377213+00:00",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 84,
+      "sha256": "9380d9cfa593984d7e05fc96a2d9f4778899523dd5d5c6c3d02e8f0558e885de"
+    },
+    {
+      "path": "carrotquest_mcp/__init__.py",
+      "bytes": 62,
+      "sha256": "3a25e884e489222172a6b4b023843ca6e580df2d95eefc37b05e3c3cb0c9dc4e"
+    },
+    {
+      "path": "carrotquest_mcp/access.py",
+      "bytes": 1412,
+      "sha256": "200f75173cc317ab88206556ca645251c772a7fa3bea28cc4ce6671187af102a"
+    },
+    {
+      "path": "carrotquest_mcp/api.py",
+      "bytes": 8173,
+      "sha256": "23fb10416b4a1dae25e8518c27654db71e4d0183d545ffc8f1dac54ac36489d1"
+    },
+    {
+      "path": "carrotquest_mcp/reply_gateway.py",
+      "bytes": 8583,
+      "sha256": "dff1a935fb5f0eeb8f6f1b11a61ac11dd3df7f842af55f39ddd3c732c4e7ea08"
+    },
+    {
+      "path": "carrotquest_mcp/setup.py",
+      "bytes": 1182,
+      "sha256": "8c638c6fe8317b3988521a06ea8c83ab34c081e99077b090c01bcd7d5647b576"
+    },
+    {
+      "path": "carrotquest_mcp/setup_gui.py",
+      "bytes": 1223,
+      "sha256": "b0385775d92545e82d71c3d85261ae57ca4b1469aa0a227c7188309f6635f142"
+    },
+    {
+      "path": "integrations/kit-vending/check_machine_state.py",
+      "bytes": 1102,
+      "sha256": "fb9341235f47417f26ec40375ec69c45bbb852d570a734649a60dd927239f80c"
+    },
+    {
+      "path": "integrations/kit-vending/kit_vending.py",
+      "bytes": 15814,
+      "sha256": "1e370017311be66d182b89a4a5faa1737db21411a232c394de6aa56a557a5715"
+    },
+    {
+      "path": "integrations/kit-vending/README.md",
+      "bytes": 2303,
+      "sha256": "91b28ced4be687f80947029ecea40141affddf53c4c8d648fa2b014d7aa83ca0"
+    },
+    {
+      "path": "integrations/kit-vending/setup_gui.py",
+      "bytes": 3414,
+      "sha256": "aa8be4785ce0cd35171f6be1ecb0fc3cdcb98f90f6f7f519019904197f8cc76b"
+    },
+    {
+      "path": "integrations/kit-vending/start-setup.cmd",
+      "bytes": 44,
+      "sha256": "947801adb742e87817cda47648b4fbf8d4db147b70714529333bfe2ef9562bc4"
+    },
+    {
+      "path": "integrations/kit-vending/VendorTransport.cs",
+      "bytes": 1248,
+      "sha256": "9f50426226ac9e5bd17ea0fd82c6682223719e63eab5b354ce8eb1ddd0d4d251"
+    },
+    {
+      "path": "integrations/kit-vending/VendorTransport.exe",
+      "bytes": 5120,
+      "sha256": "daeb58db1be2fc8f9582120f4ada17a24a319b82778604f65b711e432c30833f"
+    },
+    {
+      "path": "kit_connectivity_monitor/__init__.py",
+      "bytes": 57,
+      "sha256": "799170f2b0bd7c160a46fa9eac9ceab9ddaeafbdd84aa104c2760de126669427"
+    },
+    {
+      "path": "kit_connectivity_monitor/config.py",
+      "bytes": 185,
+      "sha256": "26faac062ca852272ed4d20525d2e6d9fce085829762124209b83034d8aa176c"
+    },
+    {
+      "path": "kit_connectivity_monitor/monitor.py",
+      "bytes": 7239,
+      "sha256": "186bead3a11f7a19c56f2212ae2801e9b7deb036ac0ab27e50861f0c57b55350"
+    },
+    {
+      "path": "kit_partner_alerts/__init__.py",
+      "bytes": 60,
+      "sha256": "4f8848f060a22b1ea0b92dad2cf81e4123c5e808489fa2b2741e9749aef1d7f3"
+    },
+    {
+      "path": "kit_partner_alerts/install_schedule.ps1",
+      "bytes": 1655,
+      "sha256": "44924f35012ddb2f9b13f5fa43b55a7511438deb723c6b5cff82373f6c359fa1"
+    },
+    {
+      "path": "kit_partner_alerts/monitor.py",
+      "bytes": 18776,
+      "sha256": "61fc5fa76a1821d8b56331e05534a07921b68ddf2681ad130631beaf011cbbff"
+    },
+    {
+      "path": "kit_partner_alerts/README.md",
+      "bytes": 4599,
+      "sha256": "b880f482a484ac9ff127be159b8ed52a375c0af4ccd14155083787667788be67"
+    },
+    {
+      "path": "migration_state/igor_events.jsonl",
+      "bytes": 173946,
+      "sha256": "69cdde2503d715d9b5ad9c641c4b08449a9e2c6ba7df2937c85d92cdac83eb41"
+    },
+    {
+      "path": "migration_state/igor_state.json",
+      "bytes": 18948,
+      "sha256": "311736858022c6c5f40f097faff36713de59d8543b7ba55157a255658b3e5863"
+    },
+    {
+      "path": "migration_state/shadow_pilot.sqlite3",
+      "bytes": 2453504,
+      "sha256": "822a07c3a6aa7b009f4ebecce631a6d8aac3f5b7c28a1122c26973f99346e906"
+    },
+    {
+      "path": "ops/start_proactive_dashboard.cmd",
+      "bytes": 96,
+      "sha256": "419f7985594a1e9f8040964d9dd58458cf1e21d6d3fed61fbd4e476caf197e7b"
+    },
+    {
+      "path": "ops/start_proactive_dashboard.ps1",
+      "bytes": 954,
+      "sha256": "8972f925fc9674580e9a924cd5931f5061d2a7bf79cb39ec3f06a013d73a8395"
+    },
+    {
+      "path": "proactive_dashboard/__init__.py",
+      "bytes": 66,
+      "sha256": "8a62258fccc1187bd0978f5a86d2dbac2f020b450c54ff8fc0ca2ef8b1d276c9"
+    },
+    {
+      "path": "proactive_dashboard/README.md",
+      "bytes": 5402,
+      "sha256": "bfa16180c8e6974e7dc3a4e588a7fedb0bc518a6e9aff7d02d1f30f3d817e488"
+    },
+    {
+      "path": "proactive_dashboard/server.py",
+      "bytes": 16611,
+      "sha256": "62a3bae0424c1bccb0ab3e044e4b7e8932cd849bc2a26ce76725a0f2b9ca7cf3"
+    },
+    {
+      "path": "proactive_dashboard/static/app.js",
+      "bytes": 22689,
+      "sha256": "9b32171e52475d6b14857eb11a2e25d555d200c5a0f85f64199be4365b5db94f"
+    },
+    {
+      "path": "proactive_dashboard/static/extra.css",
+      "bytes": 5841,
+      "sha256": "d3c2b543ae666dda21be7de4f4cb8f6cca91c14c2eca80ab23b2ed52ffee2280"
+    },
+    {
+      "path": "proactive_dashboard/static/index.html",
+      "bytes": 10512,
+      "sha256": "6268ede03e8ac38948d869184fa50b8373e9d21de6e274310cea5a98cbbdbd51"
+    },
+    {
+      "path": "proactive_dashboard/static/pilot.css",
+      "bytes": 2069,
+      "sha256": "35b3b9ef40df0b99f162aceb44c6dccd71130ee4af1a939daf764a1b3cb6b795"
+    },
+    {
+      "path": "proactive_dashboard/static/pilot.html",
+      "bytes": 3246,
+      "sha256": "a11399e9ff159ec43ce4447a8fe0a376639416a9aa4c112b5fb5385ed1f87ac7"
+    },
+    {
+      "path": "proactive_dashboard/static/pilot.js",
+      "bytes": 4078,
+      "sha256": "57550c91a63818cca72656098ff72cfac435eaeaeba67cc5af7f8be7d409c500"
+    },
+    {
+      "path": "proactive_dashboard/static/styles.css",
+      "bytes": 6775,
+      "sha256": "36cdd6e91b3becf82221f62b89e462da6ede4ab54514b73640451e9917d4c4c9"
+    },
+    {
+      "path": "proactive_dashboard/tests/test_server.py",
+      "bytes": 7738,
+      "sha256": "26f383659bff0f301e0ae8e783565d455b4e8890d04b4a3db742c15a4a1086d3"
+    },
+    {
+      "path": "proactive_shadow/__init__.py",
+      "bytes": 51,
+      "sha256": "942bacfa561899ee5d1eb6e58d9fd2e27d33a55d6dfef77370311e179315a157"
+    },
+    {
+      "path": "proactive_shadow/audit_recipients.py",
+      "bytes": 7112,
+      "sha256": "b8c1e97476f822ef4fb0182d9528096f3a47a1032db2620daf6ae25a941e8043"
+    },
+    {
+      "path": "proactive_shadow/daily_report.py",
+      "bytes": 6234,
+      "sha256": "8df3f8787b40cf55097e2925fbe88fb9e431b6c177a5c3fd266f4c263e3f8c41"
+    },
+    {
+      "path": "proactive_shadow/dashboard.py",
+      "bytes": 4611,
+      "sha256": "5708ba8798ae0e5e0e9460e837b22321b5c031f422299c027e009f17c2a5fd72"
+    },
+    {
+      "path": "proactive_shadow/delivery.py",
+      "bytes": 8592,
+      "sha256": "3298630b1f704e669bbb0a86c5f95fb12289085abd56aed2310a4111ffea2467"
+    },
+    {
+      "path": "proactive_shadow/install_schedule.ps1",
+      "bytes": 2218,
+      "sha256": "378b165f99f094039380ec1370ef3bf28eba38317fa6b15d3beee3c554ac3418"
+    },
+    {
+      "path": "proactive_shadow/monitor.py",
+      "bytes": 9002,
+      "sha256": "c8c4581dc1cbec45a7866bb8e8c03ae0324ad6e8f701560b3ab2559baa1e0952"
+    },
+    {
+      "path": "proactive_shadow/partners.py",
+      "bytes": 3306,
+      "sha256": "0f2d9bba954b12287e585167466f028e97baf455f1605b63a71b4e902cf11bb8"
+    },
+    {
+      "path": "proactive_shadow/README.md",
+      "bytes": 7264,
+      "sha256": "efe82882596afc0eeb27eeda5b8e5b18fa3371cf048dcc549f96c22ea505fbca"
+    },
+    {
+      "path": "proactive_shadow/recipient_audit_2026-11-13.md",
+      "bytes": 5772,
+      "sha256": "e2ca6375ce9e6e1151b9a4c932e17c12f85afa83a3953af7e6d868623d297179"
+    },
+    {
+      "path": "proactive_shadow/recipient_routes.py",
+      "bytes": 6675,
+      "sha256": "1fce9a62ea259a40338024a9ad4af4489b3f0d0e163392a6803fc9dea8b9f51b"
+    },
+    {
+      "path": "proactive_shadow/tests/__init__.py",
+      "bytes": 39,
+      "sha256": "cb4099f0d69ce918a29857a882bb42dc47a0bccb701bbd378cd0c2b376ecd863"
+    },
+    {
+      "path": "proactive_shadow/tests/test_delivery.py",
+      "bytes": 4517,
+      "sha256": "f2fc4b74a619ad7dc833fa6f0fdcc6598e5157b622b4db86654e41754174a022"
+    },
+    {
+      "path": "proactive_shadow/tests/test_monitor.py",
+      "bytes": 5191,
+      "sha256": "5cf4efafdc7d1c4ada432cf01bf03363633688905935a63f2798f9dadd38045e"
+    },
+    {
+      "path": "proactive_shadow/tests/test_recipient_routes.py",
+      "bytes": 6240,
+      "sha256": "0fff0550d4058d5167102993bd3710b2dad458dfb99f0e5310fd883598ac159f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7697,
+      "sha256": "0be1e0f5c3697d246ec46c592e04ae6b08ce66b8bafc2d36f046005fa4c9a650"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 18,
+      "sha256": "dfb599a9b86d5de859901751a5562b7103217f4de74f4313c95998ea422c345a"
+    },
+    {
+      "path": "restore_state.ps1",
+      "bytes": 1183,
+      "sha256": "e6e5e4197793d8e6bbbc238b32b5ba7944cce57d545e150857aef9902b3f0a88"
+    },
+    {
+      "path": "setup_owner_reports.py",
+      "bytes": 880,
+      "sha256": "f215ecf61a16837a395ab49060bbdd692935cae72f314fffafeda4a324de7a50"
+    },
+    {
+      "path": "telegram-codex/bridge.py",
+      "bytes": 92676,
+      "sha256": "f86a641a60610678d21f8a38cb6dd64b5ef82a902e00a00df9b00519997d9430"
+    },
+    {
+      "path": "telegram-codex/secure_store.py",
+      "bytes": 3437,
+      "sha256": "6ae583de4864b017fb1989036b58f55db3451677fe37c7293f1f270dac0f40f6"
+    },
+    {
+      "path": "weekly_top10/__init__.py",
+      "bytes": 42,
+      "sha256": "efba51ad6bcedbe116213f7d5df5c07fde2e448f4e57cfc2a0d65f11ac9e5881"
+    },
+    {
+      "path": "weekly_top10/config.py",
+      "bytes": 766,
+      "sha256": "8e1939ef8b8ab3a98127d269d6265d97242945e46f807bc8416ac905fa77b1a7"
+    },
+    {
+      "path": "weekly_top10/delivery.py",
+      "bytes": 4782,
+      "sha256": "5e7e171af812a7c6e9c9d0ddb4e061d52fb95bb1b04485015236f0dac5c1e7a1"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"""Weekly partner ranking automation."""
+

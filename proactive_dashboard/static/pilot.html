@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пилот уведомлений — Проактивная помощь</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/pilot.css">
+  <script src="/pilot.js" defer></script>
+</head>
+<body>
+  <div class="pilot-shell">
+    <header class="pilot-header">
+      <div class="brand">TAKE<span>&amp;</span>WAKE<small>ПРОАКТИВНАЯ ПОМОЩЬ</small></div>
+      <a href="/" class="back">← Основной дашборд</a>
+    </header>
+    <main class="pilot-main">
+      <div class="eyebrow">ТЕСТ НАГРУЗКИ УВЕДОМЛЕНИЙ</div>
+      <h1>Пилот: 17 партнёров</h1>
+      <p class="lead" id="mode-description">Загружаем режим уведомлений…</p>
+      <div class="pilot-toolbar"><span id="freshness">Загружаем снимок…</span><button id="refresh" class="primary" type="button">↻ Обновить</button></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <section class="pilot-metrics" aria-label="Сводка пилота">
+        <div class="metric good"><span>Партнёров</span><strong id="partners-count">—</strong><small>в режиме наблюдения</small></div>
+        <div class="metric"><span>Автоматов</span><strong id="machines-count">—</strong><small>в KiT</small></div>
+        <div class="metric warning"><span>Отправили бы за 24 часа</span><strong id="daily-count">—</strong><small id="actual-count">Загружаем отправки…</small></div>
+        <div class="metric"><span>Отправили бы за весь тест</span><strong id="all-count">—</strong><small>по зарегистрированным эпизодам</small></div>
+      </section>
+      <section class="panel">
+        <div class="panel-header"><div><div class="eyebrow">ПО КАЖДОМУ ПАРТНЁРУ</div><h2>Уведомления</h2></div><span class="minor">Последние 24 часа и весь период</span></div>
+        <div class="pilot-table-wrap"><table><thead><tr><th>ПАРТНЁР</th><th>КАНАЛ</th><th>ТА</th><th>ПРОБЛЕМЫ СЕЙЧАС</th><th>БЫЛО БЫ ЗА 24 Ч</th><th>ОТПРАВЛЕНО ЗА 24 Ч</th><th>ЗАБЛОКИРОВАНО</th><th>ВСЕГО В ТЕСТЕ</th><th>ТИПЫ ЗА 24 ЧАСА</th></tr></thead><tbody id="partner-rows"></tbody></table></div>
+      </section>
+      <section class="panel">
+        <div class="eyebrow">ЖУРНАЛ</div><h2>Последние предполагаемые сообщения</h2>
+        <div id="recent-alerts" class="recent-alerts"></div>
+      </section>
+      <p class="pilot-note">Существовавшие проблемы при первом опросе становятся базой и не считаются новым уведомлением. Если компьютер выключен или спит, проверки KiT не выполняются; время последнего опроса показано выше.</p>
+    </main>
+  </div>
+</body>
+</html>

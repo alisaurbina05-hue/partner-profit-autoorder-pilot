@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+proactive_dashboard/data/
+proactive_dashboard/*.log
+*.tmp

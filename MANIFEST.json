@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-12-18T11:19:21.377213+00:00",
+  "created_at_utc": "2026-12-18T11:21:47.310686+00:00",
   "files": [
     {
       "path": ".gitignore",
@@ -114,12 +114,12 @@
     {
       "path": "migration_state/igor_state.json",
       "bytes": 18948,
-      "sha256": "311736858022c6c5f40f097faff36713de59d8543b7ba55157a255658b3e5863"
+      "sha256": "530e2c79d297a9f739eb9b870fe6848a44d83c2f968a56dc4a90f5767d868ef7"
     },
     {
       "path": "migration_state/shadow_pilot.sqlite3",
       "bytes": 2453504,
-      "sha256": "822a07c3a6aa7b009f4ebecce631a6d8aac3f5b7c28a1122c26973f99346e906"
+      "sha256": "587f4d1bc6d2274433c3844146bf7c87812e480d909b39334d6d687903095e83"
     },
     {
       "path": "ops/start_proactive_dashboard.cmd",
@@ -213,8 +213,8 @@
     },
     {
       "path": "proactive_shadow/install_schedule.ps1",
-      "bytes": 2218,
-      "sha256": "378b165f99f094039380ec1370ef3bf28eba38317fa6b15d3beee3c554ac3418"
+      "bytes": 2227,
+      "sha256": "d66bdf24a6ba8f03d093acacd271a5fecc1b0ac9738ee42d4f6ecbbdf34f3a92"
     },
     {
       "path": "proactive_shadow/monitor.py",
@@ -263,8 +263,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7697,
-      "sha256": "0be1e0f5c3697d246ec46c592e04ae6b08ce66b8bafc2d36f046005fa4c9a650"
+      "bytes": 7893,
+      "sha256": "ba97371aa685a61faa60b81311ee4ba89ecee965c982bd1ef9ffaac1459a203a"
     },
     {
       "path": "requirements.txt",

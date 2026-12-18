@@ -21,7 +21,7 @@ $pollSettings = New-ScheduledTaskSettingsSet -Hidden -StartWhenAvailable `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 9) -MultipleInstances IgnoreNew
 Register-ScheduledTask -TaskName $PollTaskName -Action $pollAction -Trigger $pollTrigger `
     -Settings $pollSettings -Principal $principal `
-    -Description 'Every 10 minutes reads KiT and records would-send alerts. Sends nothing to partners.' `
+    -Description 'Every 10 minutes reads KiT, records alerts, and delivers new events when delivery is enabled.' `
     -Force | Out-Null
 
 $reportAction = New-ScheduledTaskAction -Execute $pythonPath -Argument '-m proactive_shadow.daily_report' -WorkingDirectory $projectRoot
